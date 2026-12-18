@@ -1,0 +1,124 @@
+{
+  "user_id": "U-02091",
+  "arm": "holdout",
+  "profile": {
+    "user_id": "U-02091",
+    "signup_at": "2024-11-08T03:59:12.286Z",
+    "subscription_status": "lapsed",
+    "plan_started_at": "",
+    "plan_ends_at": "",
+    "preferred_dialect": "d2",
+    "preferred_language": "hin",
+    "notifications_opt_in": "true",
+    "whatsapp_opt_in": "true",
+    "platform": "android",
+    "updated_at": "2026-09-29T03:43:40.919Z",
+    "snapshot_at": "2026-09-30T00:00:00.000Z"
+  },
+  "profile_conflicts": [],
+  "events": [
+    {
+      "event_id": "9563fb1c-9175-4d03-a231-67c7c0c0869e",
+      "user_id": "U-02091",
+      "event": "app_open",
+      "occurred_at": "2026-09-22T11:12:06.000Z",
+      "sent_at": "2026-09-23T10:10:52.024Z",
+      "received_at": "2026-09-23T10:10:52.801Z",
+      "session_id": "4a5d7c24-5ca7-42f6-b220-e49787a16b31",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {},
+      "_effective_at": "2026-09-23T10:10:52.801Z"
+    },
+    {
+      "event_id": "f1211b85-7a99-46df-9f19-0203b3541d8c",
+      "user_id": "U-02091",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-22T11:12:35.000Z",
+      "sent_at": "2026-09-23T10:11:21.024Z",
+      "received_at": "2026-09-23T10:11:23.371Z",
+      "session_id": "4a5d7c24-5ca7-42f6-b220-e49787a16b31",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-23T10:11:23.371Z"
+    },
+    {
+      "event_id": "b087f375-6f6a-4a58-8425-b7cdb8ffced8",
+      "user_id": "U-02091",
+      "event": "app_open",
+      "occurred_at": "2026-09-30T07:52:41.497Z",
+      "sent_at": "2026-10-01T04:45:30.995Z",
+      "received_at": "2026-10-01T04:45:31.995Z",
+      "session_id": "aed37b43-5149-4d3e-af36-ee083dd57e35",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {},
+      "deliver_at": "2026-10-01T04:45:31.995Z",
+      "_is_current_trigger": true,
+      "_effective_at": "2026-09-30T07:52:42.497Z"
+    },
+    {
+      "event_id": "a02f1889-16b5-4410-a17e-a36dd3dc60ef",
+      "user_id": "U-02091",
+      "event": "app_open",
+      "occurred_at": "2026-09-22T17:35:05.000Z",
+      "sent_at": "2026-10-01T16:30:00.583Z",
+      "received_at": "2026-10-01T16:30:03.030Z",
+      "session_id": "3349f45c-7234-4a6e-8a6b-17b585655218",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {},
+      "deliver_at": "2026-10-01T16:30:03.030Z",
+      "_effective_at": "2026-10-01T16:30:03.030Z"
+    },
+    {
+      "event_id": "80c22fae-5313-4498-a0c2-13f85d3907b6",
+      "user_id": "U-02091",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-22T17:35:20.000Z",
+      "sent_at": "2026-10-01T16:30:15.583Z",
+      "received_at": "2026-10-01T16:30:18.308Z",
+      "session_id": "3349f45c-7234-4a6e-8a6b-17b585655218",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {
+        "layout": "default"
+      },
+      "deliver_at": "2026-10-01T16:30:18.308Z",
+      "_effective_at": "2026-10-01T16:30:18.308Z"
+    }
+  ],
+  "active_goal": null,
+  "goal_history": [],
+  "decisions": [
+    {
+      "decision_id": "D-00397",
+      "at": "2026-10-01T04:45:31.995Z",
+      "trigger_event_id": "b087f375-6f6a-4a58-8425-b7cdb8ffced8",
+      "action_id": null,
+      "goal_id": null,
+      "action": "NO_ACTION",
+      "reason": "trigger is stale (75169 seconds by simulator clock correction); no real-time intervention"
+    }
+  ],
+  "learning": [],
+  "last_app_setting": {
+    "value": "d2",
+    "received_at": "2026-10-01T04:45:31.995Z",
+    "source": "event:b087f375-6f6a-4a58-8425-b7cdb8ffced8"
+  },
+  "opt_out_channels": []
+}

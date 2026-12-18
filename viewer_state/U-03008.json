@@ -1,0 +1,90 @@
+{
+  "user_id": "U-03008",
+  "arm": "holdout",
+  "profile": {
+    "user_id": "U-03008",
+    "signup_at": "2026-03-25T13:00:29.891Z",
+    "subscription_status": "never",
+    "plan_started_at": "",
+    "plan_ends_at": "",
+    "preferred_dialect": "d3",
+    "preferred_language": "hin",
+    "notifications_opt_in": "true",
+    "whatsapp_opt_in": "true",
+    "platform": "android",
+    "updated_at": "2026-09-29T07:14:24.866Z",
+    "snapshot_at": "2026-09-30T00:00:00.000Z"
+  },
+  "profile_conflicts": [],
+  "events": [
+    {
+      "event_id": "02d4ad2d-c35a-4e89-80fc-2d08ac68f9c5",
+      "user_id": "U-03008",
+      "event": "app_open",
+      "occurred_at": "2026-10-01T15:04:32.659Z",
+      "sent_at": "2026-10-01T15:04:32.659Z",
+      "received_at": "2026-10-01T15:04:34.188Z",
+      "session_id": "0aa4d753-905d-48ee-b2af-d60de678c441",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "deliver_at": "2026-10-01T15:04:34.188Z",
+      "_is_current_trigger": true,
+      "_effective_at": "2026-10-01T15:04:34.188Z"
+    }
+  ],
+  "active_goal": null,
+  "goal_history": [
+    {
+      "goal_id": "G02",
+      "deadline": "2026-10-04T15:04:34.188Z",
+      "success_event": "episode_completed",
+      "window_hours": 72,
+      "eligibility_evidence": "history:no_episode_completed",
+      "target_slug": null,
+      "target_title_id": null,
+      "selection_reason": "G02 is eligible from history:no_episode_completed; fixed priority order prefers this evidenced, time-bounded goal over lower-priority candidates",
+      "eligibility_note": null,
+      "started_at": "2026-10-01T15:04:34.188Z",
+      "status": "SUCCEEDED",
+      "rule_version": "2026-09-30",
+      "success_signal": {
+        "event": "episode_completed",
+        "condition": "episode_completed"
+      },
+      "judged_at": "2026-10-01T15:14:50.188Z",
+      "success_evidence": "oua-018574",
+      "outcome": {
+        "status": "SUCCEEDED",
+        "event_id": "oua-018574",
+        "event": "episode_completed"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "decision_id": "D-02024",
+      "at": "2026-10-01T15:04:34.188Z",
+      "trigger_event_id": "02d4ad2d-c35a-4e89-80fc-2d08ac68f9c5",
+      "action_id": null,
+      "goal_id": "G02",
+      "action": "NO_ACTION",
+      "reason": "randomized holdout assignment; all agent actions are suppressed"
+    }
+  ],
+  "learning": [
+    {
+      "goal_id": "G02",
+      "outcome": "SUCCEEDED",
+      "evidence": "oua-018574"
+    }
+  ],
+  "last_app_setting": {
+    "value": "d3",
+    "received_at": "2026-10-01T15:04:34.188Z",
+    "source": "event:02d4ad2d-c35a-4e89-80fc-2d08ac68f9c5"
+  },
+  "opt_out_channels": []
+}

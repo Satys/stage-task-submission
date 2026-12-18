@@ -1,0 +1,170 @@
+{
+  "user_id": "U-00607",
+  "arm": "holdout",
+  "profile": {
+    "user_id": "U-00607",
+    "signup_at": "2026-07-13T15:06:47.976Z",
+    "subscription_status": "never",
+    "plan_started_at": "",
+    "plan_ends_at": "",
+    "preferred_dialect": "d3",
+    "preferred_language": "hin",
+    "notifications_opt_in": "true",
+    "whatsapp_opt_in": "false",
+    "platform": "android",
+    "updated_at": "2026-09-28T20:06:20.052Z",
+    "snapshot_at": "2026-09-30T00:00:00.000Z"
+  },
+  "profile_conflicts": [],
+  "events": [
+    {
+      "event_id": "fc156b6b-78a1-4e69-9057-7e574b40667d",
+      "user_id": "U-00607",
+      "event": "app_open",
+      "occurred_at": "2026-09-04T11:02:31.000Z",
+      "sent_at": "2026-09-04T11:02:31.000Z",
+      "received_at": "2026-09-04T11:02:32.470Z",
+      "session_id": "06aaf740-c5ad-4433-992c-fd436115efd8",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {
+        "deeplink": "ott://c/cmp015/d3/title/T0901"
+      },
+      "_effective_at": "2026-09-04T11:02:32.470Z"
+    },
+    {
+      "event_id": "f8ed24d5-127c-4334-986c-9060271430b5",
+      "user_id": "U-00607",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-04T11:02:42.000Z",
+      "sent_at": "2026-09-04T11:02:42.000Z",
+      "received_at": "2026-09-04T11:02:43.046Z",
+      "session_id": "06aaf740-c5ad-4433-992c-fd436115efd8",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-04T11:02:43.046Z"
+    },
+    {
+      "event_id": "c57e769e-2c9a-46a3-a35f-ffea796d9100",
+      "user_id": "U-00607",
+      "event": "app_open",
+      "occurred_at": "2026-09-10T14:43:02.000Z",
+      "sent_at": "2026-09-10T14:43:02.000Z",
+      "received_at": "2026-09-10T14:43:02.519Z",
+      "session_id": "93210e63-23f4-4090-b22e-eea6fd7ac677",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {},
+      "_effective_at": "2026-09-10T14:43:02.519Z"
+    },
+    {
+      "event_id": "cd2bda7b-8324-4a52-9486-0fe1397a8a28",
+      "user_id": "U-00607",
+      "event": "app_open",
+      "occurred_at": "2026-09-12T09:50:05.000Z",
+      "sent_at": "2026-09-12T10:00:46.707Z",
+      "received_at": "2026-09-12T10:00:48.983Z",
+      "session_id": "d43ce141-7a1d-4d30-aaf3-6b3bf988adf5",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {},
+      "_effective_at": "2026-09-12T10:00:48.983Z"
+    },
+    {
+      "event_id": "07f9e349-ab05-4a50-a30b-e84376ca1e5e",
+      "user_id": "U-00607",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-12T09:50:25.000Z",
+      "sent_at": "2026-09-12T10:01:06.707Z",
+      "received_at": "2026-09-12T10:01:07.728Z",
+      "session_id": "d43ce141-7a1d-4d30-aaf3-6b3bf988adf5",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-12T10:01:07.728Z"
+    },
+    {
+      "event_id": "06982ebd-736c-43a9-927d-437419018ce0",
+      "user_id": "U-00607",
+      "event": "app_open",
+      "occurred_at": "2026-10-01T16:50:18.000Z",
+      "sent_at": "2026-10-01T16:50:18.000Z",
+      "received_at": "2026-10-01T16:50:20.899Z",
+      "session_id": "e7746a99-1d48-4fb7-b71a-2eb09da72f7d",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.2.0",
+      "properties": {},
+      "deliver_at": "2026-10-01T16:50:20.899Z",
+      "_is_current_trigger": true,
+      "_effective_at": "2026-10-01T16:50:20.899Z"
+    }
+  ],
+  "active_goal": null,
+  "goal_history": [
+    {
+      "goal_id": "G02",
+      "deadline": "2026-10-04T16:50:20.899Z",
+      "success_event": "episode_completed",
+      "window_hours": 72,
+      "eligibility_evidence": "history:no_episode_completed",
+      "target_slug": null,
+      "target_title_id": null,
+      "selection_reason": "G02 is eligible from history:no_episode_completed; fixed priority order prefers this evidenced, time-bounded goal over lower-priority candidates",
+      "eligibility_note": null,
+      "started_at": "2026-10-01T16:50:20.899Z",
+      "status": "FAILED",
+      "rule_version": "2026-09-30",
+      "success_signal": {
+        "event": "episode_completed",
+        "condition": "episode_completed"
+      },
+      "judged_at": "2026-10-15T18:30:00.000Z",
+      "reason": "goal window elapsed without qualifying outcome signal",
+      "outcome": {
+        "status": "FAILED",
+        "reason": "goal window elapsed without qualifying outcome signal"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "decision_id": "D-02464",
+      "at": "2026-10-01T16:50:20.899Z",
+      "trigger_event_id": "06982ebd-736c-43a9-927d-437419018ce0",
+      "action_id": null,
+      "goal_id": "G02",
+      "action": "NO_ACTION",
+      "reason": "randomized holdout assignment; all agent actions are suppressed"
+    }
+  ],
+  "learning": [
+    {
+      "goal_id": "G02",
+      "outcome": "FAILED",
+      "evidence": null
+    }
+  ],
+  "last_app_setting": {
+    "value": "d3",
+    "received_at": "2026-10-01T16:50:20.899Z",
+    "source": "event:06982ebd-736c-43a9-927d-437419018ce0"
+  },
+  "opt_out_channels": []
+}

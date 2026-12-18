@@ -1,0 +1,140 @@
+{
+  "user_id": "U-02558",
+  "arm": "agent",
+  "profile": {},
+  "profile_conflicts": [],
+  "events": [
+    {
+      "event_id": "75a5faee-ded0-4603-be11-018cece2c031",
+      "user_id": "U-02558",
+      "event": "signup_completed",
+      "occurred_at": "2026-09-29T23:50:09.872Z",
+      "sent_at": "2026-09-29T23:50:09.872Z",
+      "received_at": "2026-09-29T23:50:11.431Z",
+      "session_id": "0c20d8ee-2b54-4743-b1ae-3aeb9e20695f",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.1.4",
+      "properties": {
+        "method": "phone_otp"
+      },
+      "_effective_at": "2026-09-29T23:50:11.431Z"
+    },
+    {
+      "event_id": "a6d96e5e-d60d-4032-83d3-387f20e84c55",
+      "user_id": "U-02558",
+      "event": "login_success",
+      "occurred_at": "2026-09-29T23:50:23.872Z",
+      "sent_at": "2026-09-29T23:50:23.872Z",
+      "received_at": "2026-09-29T23:50:26.389Z",
+      "session_id": "0c20d8ee-2b54-4743-b1ae-3aeb9e20695f",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.1.4",
+      "properties": {},
+      "_effective_at": "2026-09-29T23:50:26.389Z"
+    },
+    {
+      "event_id": "d95b6f88-4797-47c7-af98-7487d09b795d",
+      "user_id": "U-02558",
+      "event": "app_open",
+      "occurred_at": "2026-09-29T23:50:26.872Z",
+      "sent_at": "2026-09-29T23:50:26.872Z",
+      "received_at": "2026-09-29T23:50:29.287Z",
+      "session_id": "0c20d8ee-2b54-4743-b1ae-3aeb9e20695f",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.1.4",
+      "properties": {},
+      "_effective_at": "2026-09-29T23:50:29.287Z"
+    },
+    {
+      "event_id": "4f580711-28ac-4763-8e70-7666fb7faa36",
+      "user_id": "U-02558",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-29T23:50:51.872Z",
+      "sent_at": "2026-09-29T23:50:51.872Z",
+      "received_at": "2026-09-29T23:50:53.142Z",
+      "session_id": "0c20d8ee-2b54-4743-b1ae-3aeb9e20695f",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.1.4",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-29T23:50:53.142Z"
+    },
+    {
+      "event_id": "c4c1ce11-5451-46c5-bdb7-817134a52804",
+      "user_id": "U-02558",
+      "event": "app_open",
+      "occurred_at": "2026-10-01T07:49:31.000Z",
+      "sent_at": "2026-10-01T07:49:31.000Z",
+      "received_at": "2026-10-01T07:49:31.250Z",
+      "session_id": "576055f7-15ac-4cee-bab0-2b72b889c5d3",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.1.4",
+      "properties": {},
+      "deliver_at": "2026-10-01T07:49:31.250Z",
+      "_is_current_trigger": true,
+      "_effective_at": "2026-10-01T07:49:31.250Z"
+    }
+  ],
+  "active_goal": null,
+  "goal_history": [
+    {
+      "goal_id": "G01",
+      "deadline": "2026-10-02T07:49:31.250Z",
+      "success_event": "play_started",
+      "window_hours": 24,
+      "eligibility_evidence": "event:75a5faee-ded0-4603-be11-018cece2c031",
+      "target_slug": null,
+      "target_title_id": null,
+      "selection_reason": "G01 is eligible from event:75a5faee-ded0-4603-be11-018cece2c031; fixed priority order prefers this evidenced, time-bounded goal over lower-priority candidates",
+      "eligibility_note": null,
+      "started_at": "2026-10-01T07:49:31.250Z",
+      "status": "FAILED",
+      "rule_version": "2026-09-30",
+      "success_signal": {
+        "event": "play_started",
+        "condition": "play_started"
+      },
+      "judged_at": "2026-10-15T18:30:00.000Z",
+      "reason": "goal window elapsed without qualifying outcome signal",
+      "outcome": {
+        "status": "FAILED",
+        "reason": "goal window elapsed without qualifying outcome signal"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "decision_id": "D-00952",
+      "at": "2026-10-01T07:49:31.250Z",
+      "trigger_event_id": "c4c1ce11-5451-46c5-bdb7-817134a52804",
+      "action_id": null,
+      "goal_id": "G01",
+      "action": "NO_ACTION",
+      "reason": "no permitted homepage row with three safe titles is evidence-backed"
+    }
+  ],
+  "learning": [
+    {
+      "goal_id": "G01",
+      "outcome": "FAILED",
+      "evidence": null
+    }
+  ],
+  "last_app_setting": {
+    "value": "d3",
+    "received_at": "2026-10-01T07:49:31.250Z",
+    "source": "event:c4c1ce11-5451-46c5-bdb7-817134a52804"
+  },
+  "opt_out_channels": []
+}

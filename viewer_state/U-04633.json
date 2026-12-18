@@ -1,0 +1,141 @@
+{
+  "user_id": "U-04633",
+  "arm": "agent",
+  "profile": {
+    "user_id": "U-04633",
+    "signup_at": "2026-04-01T20:27:36.927Z",
+    "subscription_status": "never",
+    "plan_started_at": "",
+    "plan_ends_at": "",
+    "preferred_dialect": "d5",
+    "preferred_language": "hin",
+    "notifications_opt_in": "true",
+    "whatsapp_opt_in": "true",
+    "platform": "ios",
+    "updated_at": "2026-09-29T00:51:12.440Z",
+    "snapshot_at": "2026-09-30T00:00:00.000Z"
+  },
+  "profile_conflicts": [],
+  "events": [
+    {
+      "event_id": "7dd6503b-441b-4f70-b6c1-b0be6db6344a",
+      "user_id": "U-04633",
+      "event": "app_open",
+      "occurred_at": "2026-09-12T14:32:58.000Z",
+      "sent_at": "2026-09-12T14:32:58.000Z",
+      "received_at": "2026-09-12T14:32:59.790Z",
+      "session_id": "c113c305-1813-4d16-9efb-e8862b66bd73",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "deeplink": "ott://c/cmp056/d2/title/T0521"
+      },
+      "_effective_at": "2026-09-12T14:32:59.790Z"
+    },
+    {
+      "event_id": "e5061c24-8826-41fc-b4b2-166d08f21712",
+      "user_id": "U-04633",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-12T14:33:27.000Z",
+      "sent_at": "2026-09-12T14:33:27.000Z",
+      "received_at": "2026-09-12T14:33:28.264Z",
+      "session_id": "c113c305-1813-4d16-9efb-e8862b66bd73",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-12T14:33:28.264Z"
+    },
+    {
+      "event_id": "69f2c506-4414-4ddd-b270-e58cb6a8d47e",
+      "user_id": "U-04633",
+      "event": "app_open",
+      "occurred_at": "2026-09-21T15:13:48.000Z",
+      "sent_at": "2026-09-21T15:13:48.000Z",
+      "received_at": "2026-09-21T15:13:48.704Z",
+      "session_id": "a39ff1bf-2847-4d9c-b19d-c84f20265caa",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-21T15:13:48.704Z"
+    },
+    {
+      "event_id": "1a7285c7-d623-4a40-9b74-1f62008244ba",
+      "user_id": "U-04633",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-21T15:14:10.000Z",
+      "sent_at": "2026-09-21T15:14:10.000Z",
+      "received_at": "2026-09-21T15:14:11.765Z",
+      "session_id": "a39ff1bf-2847-4d9c-b19d-c84f20265caa",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-21T15:14:11.765Z"
+    },
+    {
+      "event_id": "e46ba0b1-4e5a-4c63-a3dd-20809713ae65",
+      "user_id": "U-04633",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-21T15:14:45.000Z",
+      "sent_at": "2026-09-21T15:14:45.000Z",
+      "received_at": "2026-09-21T15:14:46.859Z",
+      "session_id": "a39ff1bf-2847-4d9c-b19d-c84f20265caa",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1178"
+      },
+      "_effective_at": "2026-09-21T15:14:46.859Z"
+    },
+    {
+      "event_id": "5da5f9c4-d320-42af-a55e-33207f269055",
+      "user_id": "U-04633",
+      "event": "app_open",
+      "occurred_at": "2026-09-23T21:24:02.753Z",
+      "sent_at": "2026-10-01T12:25:14.000Z",
+      "received_at": "2026-10-01T12:25:15.885Z",
+      "session_id": "76a4c6f6-6e6b-4ce4-8570-4006015122ad",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "deliver_at": "2026-10-01T12:25:15.885Z",
+      "_is_current_trigger": true,
+      "_effective_at": "2026-09-23T21:24:04.638Z"
+    }
+  ],
+  "active_goal": null,
+  "goal_history": [],
+  "decisions": [
+    {
+      "decision_id": "D-01520",
+      "at": "2026-10-01T12:25:15.885Z",
+      "trigger_event_id": "5da5f9c4-d320-42af-a55e-33207f269055",
+      "action_id": null,
+      "goal_id": null,
+      "action": "NO_ACTION",
+      "reason": "trigger is stale (658871 seconds by simulator clock correction); no real-time intervention"
+    }
+  ],
+  "learning": [],
+  "last_app_setting": {
+    "value": "d5",
+    "received_at": "2026-10-01T12:25:15.885Z",
+    "source": "event:5da5f9c4-d320-42af-a55e-33207f269055"
+  },
+  "opt_out_channels": []
+}

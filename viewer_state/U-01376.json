@@ -1,0 +1,492 @@
+{
+  "user_id": "U-01376",
+  "arm": "holdout",
+  "profile": {
+    "user_id": "U-01376",
+    "signup_at": "2025-12-30T09:06:09.568Z",
+    "subscription_status": "active",
+    "plan_started_at": "2026-09-01T20:27:57.490Z",
+    "plan_ends_at": "2026-10-01T20:27:57.490Z",
+    "preferred_dialect": "d5",
+    "preferred_language": "hin",
+    "notifications_opt_in": "true",
+    "whatsapp_opt_in": "true",
+    "platform": "android",
+    "updated_at": "2026-09-29T17:21:06.572Z",
+    "snapshot_at": "2026-09-30T00:00:00.000Z"
+  },
+  "profile_conflicts": [],
+  "events": [
+    {
+      "event_id": "e0b60655-821e-4683-989c-801b35b929f2",
+      "user_id": "U-01376",
+      "event": "subscription_renewed",
+      "occurred_at": "2026-09-01T20:27:56.165Z",
+      "sent_at": "2026-09-01T20:27:56.165Z",
+      "received_at": "2026-09-01T20:27:57.490Z",
+      "session_id": "7b8c13ab-b459-47cf-9dab-3af373ae0d5f",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "plan_id": "P_MONTH",
+        "price_inr": 149
+      },
+      "_effective_at": "2026-09-01T20:27:57.490Z"
+    },
+    {
+      "event_id": "0771a36b-a5cc-46a4-8bbb-d59db357055b",
+      "user_id": "U-01376",
+      "event": "app_open",
+      "occurred_at": "2026-09-03T14:27:21.000Z",
+      "sent_at": "2026-09-03T14:27:21.000Z",
+      "received_at": "2026-09-03T14:27:21.554Z",
+      "session_id": "02255bc7-c5f8-430e-b388-f2c5aeaa522e",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "_effective_at": "2026-09-03T14:27:21.554Z"
+    },
+    {
+      "event_id": "3208ab20-110d-451c-b134-54f6b0ef5017",
+      "user_id": "U-01376",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-03T14:27:37.000Z",
+      "sent_at": "2026-09-03T14:27:37.000Z",
+      "received_at": "2026-09-03T14:27:39.631Z",
+      "session_id": "02255bc7-c5f8-430e-b388-f2c5aeaa522e",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-03T14:27:39.631Z"
+    },
+    {
+      "event_id": "2a5c1ba5-5cf1-460e-9598-1e5e0e3283f3",
+      "user_id": "U-01376",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-03T14:28:03.000Z",
+      "sent_at": "2026-09-03T14:28:03.000Z",
+      "received_at": "2026-09-03T14:28:03.324Z",
+      "session_id": "02255bc7-c5f8-430e-b388-f2c5aeaa522e",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1901"
+      },
+      "_effective_at": "2026-09-03T14:28:03.324Z"
+    },
+    {
+      "event_id": "143474ff-c8e9-4168-a6a3-f2303ba93b95",
+      "user_id": "U-01376",
+      "event": "play_started",
+      "occurred_at": "2026-09-03T14:28:27.000Z",
+      "sent_at": "2026-09-03T14:28:27.000Z",
+      "received_at": "2026-09-03T14:28:29.950Z",
+      "session_id": "02255bc7-c5f8-430e-b388-f2c5aeaa522e",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1901",
+        "episode_id": "rigu-d5-s1e1"
+      },
+      "_effective_at": "2026-09-03T14:28:29.950Z"
+    },
+    {
+      "event_id": "69bb7fc6-1b00-4077-97c0-5ba6bce7601c",
+      "user_id": "U-01376",
+      "event": "play_progress",
+      "occurred_at": "2026-09-03T15:01:12.000Z",
+      "sent_at": "2026-09-03T15:01:12.000Z",
+      "received_at": "2026-09-03T15:01:12.455Z",
+      "session_id": "02255bc7-c5f8-430e-b388-f2c5aeaa522e",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1901",
+        "episode_id": "rigu-d5-s1e1",
+        "percent": 25
+      },
+      "_effective_at": "2026-09-03T15:01:12.455Z"
+    },
+    {
+      "event_id": "ca8ac0a3-35e7-44cc-858a-be84f8486f1a",
+      "user_id": "U-01376",
+      "event": "app_open",
+      "occurred_at": "2026-09-03T15:17:16.000Z",
+      "sent_at": "2026-09-03T15:17:16.000Z",
+      "received_at": "2026-09-03T15:17:17.321Z",
+      "session_id": "3e7bc1f4-9906-4326-be96-e7adfcbb4246",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "_effective_at": "2026-09-03T15:17:17.321Z"
+    },
+    {
+      "event_id": "b598a9dc-26d1-4b51-bac4-c7a641302d40",
+      "user_id": "U-01376",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-03T15:17:20.000Z",
+      "sent_at": "2026-09-03T15:17:20.000Z",
+      "received_at": "2026-09-03T15:17:21.715Z",
+      "session_id": "3e7bc1f4-9906-4326-be96-e7adfcbb4246",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-03T15:17:21.715Z"
+    },
+    {
+      "event_id": "8a6ec6bc-433c-4c66-8a16-57a4a92b62b6",
+      "user_id": "U-01376",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-03T15:18:20.000Z",
+      "sent_at": "2026-09-03T15:18:20.000Z",
+      "received_at": "2026-09-03T15:18:20.426Z",
+      "session_id": "3e7bc1f4-9906-4326-be96-e7adfcbb4246",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1178"
+      },
+      "_effective_at": "2026-09-03T15:18:20.426Z"
+    },
+    {
+      "event_id": "fc07a364-2e10-47b1-a40d-48a26ca9d5c5",
+      "user_id": "U-01376",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-03T15:19:06.000Z",
+      "sent_at": "2026-09-03T15:19:06.000Z",
+      "received_at": "2026-09-03T15:19:08.267Z",
+      "session_id": "3e7bc1f4-9906-4326-be96-e7adfcbb4246",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1902"
+      },
+      "_effective_at": "2026-09-03T15:19:08.267Z"
+    },
+    {
+      "event_id": "f07c6690-ed30-4497-b413-f6e798fd0749",
+      "user_id": "U-01376",
+      "event": "app_open",
+      "occurred_at": "2026-09-07T13:55:03.000Z",
+      "sent_at": "2026-09-07T13:55:03.000Z",
+      "received_at": "2026-09-07T13:55:04.361Z",
+      "session_id": "47b1313f-4cab-40f0-8ff6-93cc9d0feb17",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "_effective_at": "2026-09-07T13:55:04.361Z"
+    },
+    {
+      "event_id": "7623c932-23f7-435d-841c-93d254aa9574",
+      "user_id": "U-01376",
+      "event": "login_success",
+      "occurred_at": "2026-09-08T16:02:11.000Z",
+      "sent_at": "2026-09-08T16:02:11.000Z",
+      "received_at": "2026-09-08T16:02:13.919Z",
+      "session_id": "e5d8a897-7573-4022-bc1d-2bcd792e730d",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "_effective_at": "2026-09-08T16:02:13.919Z"
+    },
+    {
+      "event_id": "6b70ad77-fcd7-4539-a3ba-35ce6c63f0d1",
+      "user_id": "U-01376",
+      "event": "app_open",
+      "occurred_at": "2026-09-08T16:02:15.000Z",
+      "sent_at": "2026-09-08T16:02:15.000Z",
+      "received_at": "2026-09-08T16:02:15.312Z",
+      "session_id": "e5d8a897-7573-4022-bc1d-2bcd792e730d",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "_effective_at": "2026-09-08T16:02:15.312Z"
+    },
+    {
+      "event_id": "637615d4-4091-4f6b-bdf0-58a98eaf1195",
+      "user_id": "U-01376",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-08T16:02:30.000Z",
+      "sent_at": "2026-09-08T16:02:30.000Z",
+      "received_at": "2026-09-08T16:02:31.739Z",
+      "session_id": "e5d8a897-7573-4022-bc1d-2bcd792e730d",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-08T16:02:31.739Z"
+    },
+    {
+      "event_id": "e534b9d9-1f2d-43d9-951c-8ff9b6bbb008",
+      "user_id": "U-01376",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-08T16:02:49.000Z",
+      "sent_at": "2026-09-08T16:02:49.000Z",
+      "received_at": "2026-09-08T16:02:49.963Z",
+      "session_id": "e5d8a897-7573-4022-bc1d-2bcd792e730d",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1180"
+      },
+      "_effective_at": "2026-09-08T16:02:49.963Z"
+    },
+    {
+      "event_id": "fc9a5eaf-4288-42c9-9598-82552face8dd",
+      "user_id": "U-01376",
+      "event": "login_success",
+      "occurred_at": "2026-09-19T15:17:45.000Z",
+      "sent_at": "2026-09-19T15:17:45.000Z",
+      "received_at": "2026-09-19T15:17:46.073Z",
+      "session_id": "51cc8a53-ffa8-4382-9f4f-a04c1ce65da0",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "_effective_at": "2026-09-19T15:17:46.073Z"
+    },
+    {
+      "event_id": "9c3a1674-3616-445c-b922-f35643980780",
+      "user_id": "U-01376",
+      "event": "app_open",
+      "occurred_at": "2026-09-19T15:17:50.000Z",
+      "sent_at": "2026-09-19T15:17:50.000Z",
+      "received_at": "2026-09-19T15:17:50.377Z",
+      "session_id": "51cc8a53-ffa8-4382-9f4f-a04c1ce65da0",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "_effective_at": "2026-09-19T15:17:50.377Z"
+    },
+    {
+      "event_id": "afc2b367-78df-4276-aad2-c854e9e5ab74",
+      "user_id": "U-01376",
+      "event": "play_started",
+      "occurred_at": "2026-09-19T15:18:26.000Z",
+      "sent_at": "2026-09-19T15:18:26.000Z",
+      "received_at": "2026-09-19T15:18:27.909Z",
+      "session_id": "51cc8a53-ffa8-4382-9f4f-a04c1ce65da0",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1178",
+        "episode_id": "rigu-d5-s1e1"
+      },
+      "_effective_at": "2026-09-19T15:18:27.909Z"
+    },
+    {
+      "event_id": "414c6afc-8327-4727-9ac2-18de69dd1137",
+      "user_id": "U-01376",
+      "event": "app_open",
+      "occurred_at": "2026-09-25T06:23:56.000Z",
+      "sent_at": "2026-09-25T06:23:56.000Z",
+      "received_at": "2026-09-25T06:23:57.082Z",
+      "session_id": "ee63ca09-bfb5-4981-bd69-7576d9c948aa",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "_effective_at": "2026-09-25T06:23:57.082Z"
+    },
+    {
+      "event_id": "c62a1e8d-2608-4639-b677-8c3841c41569",
+      "user_id": "U-01376",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-25T06:24:09.000Z",
+      "sent_at": "2026-09-25T06:24:09.000Z",
+      "received_at": "2026-09-25T06:24:11.507Z",
+      "session_id": "ee63ca09-bfb5-4981-bd69-7576d9c948aa",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-25T06:24:11.507Z"
+    },
+    {
+      "event_id": "97ee7890-7801-42ce-a2a5-10db4625066c",
+      "user_id": "U-01376",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-25T06:24:42.000Z",
+      "sent_at": "2026-09-25T06:24:42.000Z",
+      "received_at": "2026-09-25T06:24:42.488Z",
+      "session_id": "ee63ca09-bfb5-4981-bd69-7576d9c948aa",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1901"
+      },
+      "_effective_at": "2026-09-25T06:24:42.488Z"
+    },
+    {
+      "event_id": "97526299-118e-4910-8a71-517a0d9762ff",
+      "user_id": "U-01376",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-25T06:25:19.000Z",
+      "sent_at": "2026-09-25T06:25:19.000Z",
+      "received_at": "2026-09-25T06:25:19.904Z",
+      "session_id": "ee63ca09-bfb5-4981-bd69-7576d9c948aa",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1178"
+      },
+      "_effective_at": "2026-09-25T06:25:19.904Z"
+    },
+    {
+      "event_id": "83ff05a8-db59-4b63-94e6-aca984e6f00f",
+      "user_id": "U-01376",
+      "event": "play_started",
+      "occurred_at": "2026-09-25T06:26:37.000Z",
+      "sent_at": "2026-09-25T06:26:37.000Z",
+      "received_at": "2026-09-25T06:26:38.371Z",
+      "session_id": "ee63ca09-bfb5-4981-bd69-7576d9c948aa",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1177",
+        "episode_id": "gubava-gihaya-d5-s1e1"
+      },
+      "_effective_at": "2026-09-25T06:26:38.371Z"
+    },
+    {
+      "event_id": "f1c427d1-6140-48b2-a3c3-de571d7bfbfe",
+      "user_id": "U-01376",
+      "event": "play_progress",
+      "occurred_at": "2026-09-25T06:27:22.000Z",
+      "sent_at": "2026-09-25T06:27:22.000Z",
+      "received_at": "2026-09-25T06:27:24.791Z",
+      "session_id": "ee63ca09-bfb5-4981-bd69-7576d9c948aa",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "title_id": "T1177",
+        "episode_id": "gubava-gihaya-d5-s1e1",
+        "percent": 25
+      },
+      "_effective_at": "2026-09-25T06:27:24.791Z"
+    },
+    {
+      "event_id": "5dde974b-6489-4f37-acba-0dbfb4ee2f76",
+      "user_id": "U-01376",
+      "event": "app_open",
+      "occurred_at": "2026-09-29T09:33:45.000Z",
+      "sent_at": "2026-09-29T09:33:45.000Z",
+      "received_at": "2026-09-29T09:33:47.977Z",
+      "session_id": "99d30298-492a-49a1-9a7a-b5d030889169",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "deeplink": "ott://c/cmp011/d6/title/T1976"
+      },
+      "_effective_at": "2026-09-29T09:33:47.977Z"
+    },
+    {
+      "event_id": "9ba04398-7069-48d1-a5ef-37d2a81fc260",
+      "user_id": "U-01376",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-29T09:34:06.000Z",
+      "sent_at": "2026-09-29T09:34:06.000Z",
+      "received_at": "2026-09-29T09:34:08.228Z",
+      "session_id": "99d30298-492a-49a1-9a7a-b5d030889169",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-29T09:34:08.228Z"
+    },
+    {
+      "event_id": "1891e9b7-915a-455b-898b-7e5adaa35689",
+      "user_id": "U-01376",
+      "event": "app_open",
+      "occurred_at": "2026-09-24T05:35:00.997Z",
+      "sent_at": "2026-10-01T17:03:08.000Z",
+      "received_at": "2026-10-01T17:03:08.472Z",
+      "session_id": "d175fcde-5eed-4e50-97a0-693d92ad22c7",
+      "app_dialect": "d5",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "deliver_at": "2026-10-01T17:03:08.472Z",
+      "_is_current_trigger": true,
+      "_effective_at": "2026-09-24T05:35:01.469Z"
+    }
+  ],
+  "active_goal": null,
+  "goal_history": [],
+  "decisions": [
+    {
+      "decision_id": "D-02504",
+      "at": "2026-10-01T17:03:08.472Z",
+      "trigger_event_id": "1891e9b7-915a-455b-898b-7e5adaa35689",
+      "action_id": null,
+      "goal_id": null,
+      "action": "NO_ACTION",
+      "reason": "trigger is stale (646087 seconds by simulator clock correction); no real-time intervention"
+    }
+  ],
+  "learning": [],
+  "last_app_setting": {
+    "value": "d5",
+    "received_at": "2026-10-01T17:03:08.472Z",
+    "source": "event:1891e9b7-915a-455b-898b-7e5adaa35689"
+  },
+  "opt_out_channels": []
+}

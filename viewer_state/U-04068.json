@@ -1,0 +1,997 @@
+{
+  "user_id": "U-04068",
+  "arm": "agent",
+  "profile": {
+    "user_id": "U-04068",
+    "signup_at": "2026-04-15T07:01:02.766Z",
+    "subscription_status": "lapsed",
+    "plan_started_at": "",
+    "plan_ends_at": "",
+    "preferred_dialect": "d2",
+    "preferred_language": "hin",
+    "notifications_opt_in": "true",
+    "whatsapp_opt_in": "false",
+    "platform": "ios",
+    "updated_at": "2026-09-28T22:06:18.479Z",
+    "snapshot_at": "2026-09-30T00:00:00.000Z"
+  },
+  "profile_conflicts": [],
+  "events": [
+    {
+      "event_id": "8463f975-0b43-499e-8719-83b32b866e72",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-01T17:50:56.000Z",
+      "sent_at": "2026-09-01T17:50:56.000Z",
+      "received_at": "2026-09-01T17:50:56.229Z",
+      "session_id": "b858a983-265c-4722-bd11-dbdff0eeae6f",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-01T17:50:56.229Z"
+    },
+    {
+      "event_id": "42095372-3dfc-45a0-8c81-06ca95fb896c",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-01T17:51:09.000Z",
+      "sent_at": "2026-09-01T17:51:09.000Z",
+      "received_at": "2026-09-01T17:51:10.382Z",
+      "session_id": "b858a983-265c-4722-bd11-dbdff0eeae6f",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-01T17:51:10.382Z"
+    },
+    {
+      "event_id": "895b9acb-12cc-4b70-aaa7-c313f8a761cd",
+      "user_id": "U-04068",
+      "event": "play_started",
+      "occurred_at": "2026-09-01T17:52:36.000Z",
+      "sent_at": "2026-09-01T17:52:36.000Z",
+      "received_at": "2026-09-01T17:52:38.412Z",
+      "session_id": "b858a983-265c-4722-bd11-dbdff0eeae6f",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e1"
+      },
+      "_effective_at": "2026-09-01T17:52:38.412Z"
+    },
+    {
+      "event_id": "59ac90ee-787e-4fe2-949e-2c86d8fc146f",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-01T17:53:36.000Z",
+      "sent_at": "2026-09-01T17:53:36.000Z",
+      "received_at": "2026-09-01T17:53:37.611Z",
+      "session_id": "b858a983-265c-4722-bd11-dbdff0eeae6f",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e1",
+        "percent": 25
+      },
+      "_effective_at": "2026-09-01T17:53:37.611Z"
+    },
+    {
+      "event_id": "89e83e3c-4fab-4c5a-bd3a-895ae92f8c73",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-01T17:54:36.000Z",
+      "sent_at": "2026-09-01T17:54:36.000Z",
+      "received_at": "2026-09-01T17:54:37.872Z",
+      "session_id": "b858a983-265c-4722-bd11-dbdff0eeae6f",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e1",
+        "percent": 50
+      },
+      "_effective_at": "2026-09-01T17:54:37.872Z"
+    },
+    {
+      "event_id": "702ee48d-22f6-4511-873a-944f3083ced9",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-01T17:55:36.000Z",
+      "sent_at": "2026-09-01T17:55:36.000Z",
+      "received_at": "2026-09-01T17:55:37.987Z",
+      "session_id": "b858a983-265c-4722-bd11-dbdff0eeae6f",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e1",
+        "percent": 75
+      },
+      "_effective_at": "2026-09-01T17:55:37.987Z"
+    },
+    {
+      "event_id": "2b4dd236-be74-4c80-8112-0a74d4ab81fa",
+      "user_id": "U-04068",
+      "event": "episode_completed",
+      "occurred_at": "2026-09-01T17:56:16.800Z",
+      "sent_at": "2026-09-01T17:56:16.800Z",
+      "received_at": "2026-09-01T17:56:17.425Z",
+      "session_id": "b858a983-265c-4722-bd11-dbdff0eeae6f",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e1"
+      },
+      "_effective_at": "2026-09-01T17:56:17.425Z"
+    },
+    {
+      "event_id": "4528cc3f-18c3-4c3a-8ed3-90774fa87bac",
+      "user_id": "U-04068",
+      "event": "subscription_lapsed",
+      "occurred_at": "2026-09-02T04:24:28.296Z",
+      "sent_at": "2026-09-02T04:24:28.296Z",
+      "received_at": "2026-09-02T04:24:29.354Z",
+      "session_id": "73992fb7-2afe-41d3-8ae1-d460eb0843c3",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-02T04:24:29.354Z"
+    },
+    {
+      "event_id": "77b45c0b-0521-4791-8af3-16247b567005",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-02T15:38:48.000Z",
+      "sent_at": "2026-09-02T15:38:48.000Z",
+      "received_at": "2026-09-02T15:38:49.276Z",
+      "session_id": "88e45c45-9cbb-4d76-8281-ae1d3ddb714a",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-02T15:38:49.276Z"
+    },
+    {
+      "event_id": "93d38fae-b27a-4a5c-9076-78eb0b2fdc90",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-02T15:39:02.000Z",
+      "sent_at": "2026-09-02T15:39:02.000Z",
+      "received_at": "2026-09-02T15:39:04.315Z",
+      "session_id": "88e45c45-9cbb-4d76-8281-ae1d3ddb714a",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-02T15:39:04.315Z"
+    },
+    {
+      "event_id": "077c9fa6-fe0b-4343-9819-e5f11c9a33d9",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-05T16:24:37.000Z",
+      "sent_at": "2026-09-05T16:26:36.701Z",
+      "received_at": "2026-09-05T16:26:39.275Z",
+      "session_id": "2a9ace88-151f-4535-9fbc-747570570873",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-05T16:26:39.275Z"
+    },
+    {
+      "event_id": "c94a18e8-b6cb-4d96-85a3-87437c17e5aa",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-05T16:24:47.000Z",
+      "sent_at": "2026-09-05T16:26:46.701Z",
+      "received_at": "2026-09-05T16:26:47.974Z",
+      "session_id": "2a9ace88-151f-4535-9fbc-747570570873",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-05T16:26:47.974Z"
+    },
+    {
+      "event_id": "5eed9f2b-70d7-42b6-9ef8-dcdc34a19f13",
+      "user_id": "U-04068",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-05T16:25:11.000Z",
+      "sent_at": "2026-09-05T16:27:10.701Z",
+      "received_at": "2026-09-05T16:27:11.502Z",
+      "session_id": "2a9ace88-151f-4535-9fbc-747570570873",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1681"
+      },
+      "_effective_at": "2026-09-05T16:27:11.502Z"
+    },
+    {
+      "event_id": "252ee5f4-936e-4bc3-be51-4713f2eadeb3",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-10T13:26:44.000Z",
+      "sent_at": "2026-09-10T13:26:44.000Z",
+      "received_at": "2026-09-10T13:26:46.194Z",
+      "session_id": "e574f393-f960-482e-a9d0-ef91241a8ddd",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-10T13:26:46.194Z"
+    },
+    {
+      "event_id": "57235b80-f5da-43d2-89c4-0ef4a9d44a8c",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-10T13:26:58.000Z",
+      "sent_at": "2026-09-10T13:26:58.000Z",
+      "received_at": "2026-09-10T13:27:00.183Z",
+      "session_id": "e574f393-f960-482e-a9d0-ef91241a8ddd",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-10T13:27:00.183Z"
+    },
+    {
+      "event_id": "02455457-347a-4c10-884d-13ac4f74bea1",
+      "user_id": "U-04068",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-10T13:27:37.000Z",
+      "sent_at": "2026-09-10T13:27:37.000Z",
+      "received_at": "2026-09-10T13:27:38.094Z",
+      "session_id": "e574f393-f960-482e-a9d0-ef91241a8ddd",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678"
+      },
+      "_effective_at": "2026-09-10T13:27:38.094Z"
+    },
+    {
+      "event_id": "5ac2378b-1c3d-4869-aab4-fd2d6c40e6a1",
+      "user_id": "U-04068",
+      "event": "play_started",
+      "occurred_at": "2026-09-10T13:29:24.000Z",
+      "sent_at": "2026-09-10T13:29:24.000Z",
+      "received_at": "2026-09-10T13:29:25.289Z",
+      "session_id": "e574f393-f960-482e-a9d0-ef91241a8ddd",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2"
+      },
+      "_effective_at": "2026-09-10T13:29:25.289Z"
+    },
+    {
+      "event_id": "fbff1193-5158-4738-bf41-cb397b567bb8",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-10T13:30:24.000Z",
+      "sent_at": "2026-09-10T13:30:24.000Z",
+      "received_at": "2026-09-10T13:30:25.280Z",
+      "session_id": "e574f393-f960-482e-a9d0-ef91241a8ddd",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2",
+        "percent": 25
+      },
+      "_effective_at": "2026-09-10T13:30:25.280Z"
+    },
+    {
+      "event_id": "75f9f1d3-68c0-4ccf-9c2b-7ac40cb8e8e5",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-19T07:25:29.000Z",
+      "sent_at": "2026-09-19T07:25:29.000Z",
+      "received_at": "2026-09-19T07:25:31.604Z",
+      "session_id": "ab149757-a519-4e1e-bf32-ef709660e01e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "deeplink": "ott://c/cmp012/d2/title/T0521"
+      },
+      "_effective_at": "2026-09-19T07:25:31.604Z"
+    },
+    {
+      "event_id": "17d3e708-77b9-40dd-8ba7-232b28702971",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-19T07:25:54.000Z",
+      "sent_at": "2026-09-19T07:25:54.000Z",
+      "received_at": "2026-09-19T07:25:54.978Z",
+      "session_id": "ab149757-a519-4e1e-bf32-ef709660e01e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-19T07:25:54.978Z"
+    },
+    {
+      "event_id": "7509f1f5-b45e-49b5-a31c-eff74d23ce52",
+      "user_id": "U-04068",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-19T07:26:46.000Z",
+      "sent_at": "2026-09-19T07:26:46.000Z",
+      "received_at": "2026-09-19T07:26:47.897Z",
+      "session_id": "ab149757-a519-4e1e-bf32-ef709660e01e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678"
+      },
+      "_effective_at": "2026-09-19T07:26:47.897Z"
+    },
+    {
+      "event_id": "4748e056-8774-485c-b5f5-5458cd573d75",
+      "user_id": "U-04068",
+      "event": "play_started",
+      "occurred_at": "2026-09-19T07:27:46.000Z",
+      "sent_at": "2026-09-19T07:27:46.000Z",
+      "received_at": "2026-09-19T07:27:47.167Z",
+      "session_id": "ab149757-a519-4e1e-bf32-ef709660e01e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2"
+      },
+      "_effective_at": "2026-09-19T07:27:47.167Z"
+    },
+    {
+      "event_id": "2dc42d3c-610f-4a63-97a1-fdcc7e067242",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-19T07:28:46.000Z",
+      "sent_at": "2026-09-19T07:28:46.000Z",
+      "received_at": "2026-09-19T07:28:46.887Z",
+      "session_id": "ab149757-a519-4e1e-bf32-ef709660e01e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2",
+        "percent": 25
+      },
+      "_effective_at": "2026-09-19T07:28:46.887Z"
+    },
+    {
+      "event_id": "8803937a-da04-4b3c-bbfd-d5f265de6fba",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-19T07:29:46.000Z",
+      "sent_at": "2026-09-19T07:29:46.000Z",
+      "received_at": "2026-09-19T07:29:48.892Z",
+      "session_id": "ab149757-a519-4e1e-bf32-ef709660e01e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2",
+        "percent": 50
+      },
+      "_effective_at": "2026-09-19T07:29:48.892Z"
+    },
+    {
+      "event_id": "d5306918-788c-418a-afd3-3483a8e95789",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-19T15:35:53.000Z",
+      "sent_at": "2026-09-19T15:35:53.000Z",
+      "received_at": "2026-09-19T15:35:54.654Z",
+      "session_id": "8697137e-3a65-42a2-a2b6-30f87039c8c2",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-19T15:35:54.654Z"
+    },
+    {
+      "event_id": "555a702a-2fdf-433f-8bce-305d80ca3477",
+      "user_id": "U-04068",
+      "event": "play_started",
+      "occurred_at": "2026-09-19T15:36:04.000Z",
+      "sent_at": "2026-09-19T15:36:04.000Z",
+      "received_at": "2026-09-19T15:36:05.082Z",
+      "session_id": "8697137e-3a65-42a2-a2b6-30f87039c8c2",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2"
+      },
+      "_effective_at": "2026-09-19T15:36:05.082Z"
+    },
+    {
+      "event_id": "acc23358-1835-4c4f-bf7e-d4beb97c8545",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-24T11:50:33.000Z",
+      "sent_at": "2026-09-24T11:50:33.000Z",
+      "received_at": "2026-09-24T11:50:34.525Z",
+      "session_id": "30a14e7d-d7c1-4d3a-bbc1-2339d6a6da98",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-24T11:50:34.525Z"
+    },
+    {
+      "event_id": "441573ab-f7cc-4934-9dbc-03db6cd39064",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-24T11:50:42.000Z",
+      "sent_at": "2026-09-24T11:50:42.000Z",
+      "received_at": "2026-09-24T11:50:42.599Z",
+      "session_id": "30a14e7d-d7c1-4d3a-bbc1-2339d6a6da98",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-24T11:50:42.599Z"
+    },
+    {
+      "event_id": "7af80c6f-42fe-43c2-b685-d5368a381019",
+      "user_id": "U-04068",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-24T11:51:02.000Z",
+      "sent_at": "2026-09-24T11:51:02.000Z",
+      "received_at": "2026-09-24T11:51:04.412Z",
+      "session_id": "30a14e7d-d7c1-4d3a-bbc1-2339d6a6da98",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T0524"
+      },
+      "_effective_at": "2026-09-24T11:51:04.412Z"
+    },
+    {
+      "event_id": "82e2c19c-ff93-425e-921a-1afe960b0b4d",
+      "user_id": "U-04068",
+      "event": "play_started",
+      "occurred_at": "2026-09-24T11:51:44.000Z",
+      "sent_at": "2026-09-24T11:51:44.000Z",
+      "received_at": "2026-09-24T11:51:46.314Z",
+      "session_id": "30a14e7d-d7c1-4d3a-bbc1-2339d6a6da98",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2"
+      },
+      "_effective_at": "2026-09-24T11:51:46.314Z"
+    },
+    {
+      "event_id": "4b740e4c-df4c-4432-bb6e-e062c1dcd084",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-24T11:52:44.000Z",
+      "sent_at": "2026-09-24T11:52:44.000Z",
+      "received_at": "2026-09-24T11:52:44.442Z",
+      "session_id": "30a14e7d-d7c1-4d3a-bbc1-2339d6a6da98",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2",
+        "percent": 25
+      },
+      "_effective_at": "2026-09-24T11:52:44.442Z"
+    },
+    {
+      "event_id": "ac8d7994-fc9b-4a79-93e5-fc90e9436503",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-24T11:53:44.000Z",
+      "sent_at": "2026-09-24T11:53:44.000Z",
+      "received_at": "2026-09-24T11:53:46.688Z",
+      "session_id": "30a14e7d-d7c1-4d3a-bbc1-2339d6a6da98",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2",
+        "percent": 50
+      },
+      "_effective_at": "2026-09-24T11:53:46.688Z"
+    },
+    {
+      "event_id": "f3c8ed89-6c9b-4635-bd95-1c065a30d47d",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-24T11:54:44.000Z",
+      "sent_at": "2026-09-24T11:54:44.000Z",
+      "received_at": "2026-09-24T11:54:46.352Z",
+      "session_id": "30a14e7d-d7c1-4d3a-bbc1-2339d6a6da98",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2",
+        "percent": 75
+      },
+      "_effective_at": "2026-09-24T11:54:46.352Z"
+    },
+    {
+      "event_id": "5913012e-9ad8-47d8-98ee-c5b6bc35dbe7",
+      "user_id": "U-04068",
+      "event": "episode_completed",
+      "occurred_at": "2026-09-24T11:55:24.800Z",
+      "sent_at": "2026-09-24T11:55:24.800Z",
+      "received_at": "2026-09-24T11:55:26.480Z",
+      "session_id": "30a14e7d-d7c1-4d3a-bbc1-2339d6a6da98",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e2"
+      },
+      "_effective_at": "2026-09-24T11:55:26.480Z"
+    },
+    {
+      "event_id": "af4b4f8e-fd80-4a8a-9b50-c333f40183f3",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-26T14:01:14.000Z",
+      "sent_at": "2026-09-26T14:01:14.000Z",
+      "received_at": "2026-09-26T14:01:14.443Z",
+      "session_id": "bdf815f6-2ddf-4528-b67b-882de725c5f7",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-26T14:01:14.443Z"
+    },
+    {
+      "event_id": "550d1e42-7225-466b-8779-1509e9cb6a44",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-26T14:01:28.000Z",
+      "sent_at": "2026-09-26T14:01:28.000Z",
+      "received_at": "2026-09-26T14:01:29.534Z",
+      "session_id": "bdf815f6-2ddf-4528-b67b-882de725c5f7",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-26T14:01:29.534Z"
+    },
+    {
+      "event_id": "43dce88c-4228-4287-b6fa-cbdd2e3f6f1f",
+      "user_id": "U-04068",
+      "event": "search",
+      "occurred_at": "2026-09-26T14:01:57.000Z",
+      "sent_at": "2026-09-26T14:01:57.000Z",
+      "received_at": "2026-09-26T14:01:58.452Z",
+      "session_id": "bdf815f6-2ddf-4528-b67b-882de725c5f7",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "query": "nadi"
+      },
+      "_effective_at": "2026-09-26T14:01:58.452Z"
+    },
+    {
+      "event_id": "fc590a48-3068-4ef1-a70e-efa3b98ab8aa",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-26T18:44:35.000Z",
+      "sent_at": "2026-09-26T19:24:41.790Z",
+      "received_at": "2026-09-26T19:24:42.408Z",
+      "session_id": "375dcd6a-7d26-4086-abf0-81c768cb032e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-26T19:24:42.408Z"
+    },
+    {
+      "event_id": "43853465-65e4-462f-ad4c-8071cf9dbb2b",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-26T18:44:50.000Z",
+      "sent_at": "2026-09-26T19:24:56.790Z",
+      "received_at": "2026-09-26T19:24:57.866Z",
+      "session_id": "375dcd6a-7d26-4086-abf0-81c768cb032e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-26T19:24:57.866Z"
+    },
+    {
+      "event_id": "c9ce2a84-87bf-4376-9a70-4dcf5b54ba06",
+      "user_id": "U-04068",
+      "event": "play_started",
+      "occurred_at": "2026-09-26T18:46:48.000Z",
+      "sent_at": "2026-09-26T19:26:54.790Z",
+      "received_at": "2026-09-26T19:26:57.785Z",
+      "session_id": "375dcd6a-7d26-4086-abf0-81c768cb032e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e3"
+      },
+      "_effective_at": "2026-09-26T19:26:57.785Z"
+    },
+    {
+      "event_id": "559e5c24-41de-4ba4-af8c-c930f6c2fff4",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-26T18:47:33.000Z",
+      "sent_at": "2026-09-26T19:27:39.790Z",
+      "received_at": "2026-09-26T19:27:40.739Z",
+      "session_id": "375dcd6a-7d26-4086-abf0-81c768cb032e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e3",
+        "percent": 25
+      },
+      "_effective_at": "2026-09-26T19:27:40.739Z"
+    },
+    {
+      "event_id": "2480fbc6-a85c-49d4-915a-730d7ef85b88",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-26T18:48:18.000Z",
+      "sent_at": "2026-09-26T19:28:24.790Z",
+      "received_at": "2026-09-26T19:28:27.543Z",
+      "session_id": "375dcd6a-7d26-4086-abf0-81c768cb032e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e3",
+        "percent": 50
+      },
+      "_effective_at": "2026-09-26T19:28:27.543Z"
+    },
+    {
+      "event_id": "22904d46-3d6f-4fc0-ace8-b6755069ab31",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-26T18:49:03.000Z",
+      "sent_at": "2026-09-26T19:29:09.790Z",
+      "received_at": "2026-09-26T19:29:12.315Z",
+      "session_id": "375dcd6a-7d26-4086-abf0-81c768cb032e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e3",
+        "percent": 75
+      },
+      "_effective_at": "2026-09-26T19:29:12.315Z"
+    },
+    {
+      "event_id": "72b89300-9c52-4005-b20a-9e7cc99feeef",
+      "user_id": "U-04068",
+      "event": "episode_completed",
+      "occurred_at": "2026-09-26T18:49:33.600Z",
+      "sent_at": "2026-09-26T19:29:40.390Z",
+      "received_at": "2026-09-26T19:29:40.867Z",
+      "session_id": "375dcd6a-7d26-4086-abf0-81c768cb032e",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e3"
+      },
+      "_effective_at": "2026-09-26T19:29:40.867Z"
+    },
+    {
+      "event_id": "5f3aac93-db6d-4dc4-a101-aa5ce988ac0e",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-28T15:49:50.000Z",
+      "sent_at": "2026-09-28T15:49:50.000Z",
+      "received_at": "2026-09-28T15:49:50.664Z",
+      "session_id": "a90af6be-446b-4afe-ae67-3f456d170d04",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "_effective_at": "2026-09-28T15:49:50.664Z"
+    },
+    {
+      "event_id": "e6eb9e24-010e-49dd-8d77-6e38479eb74f",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-28T15:50:19.000Z",
+      "sent_at": "2026-09-28T15:50:19.000Z",
+      "received_at": "2026-09-28T15:50:19.880Z",
+      "session_id": "a90af6be-446b-4afe-ae67-3f456d170d04",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-28T15:50:19.880Z"
+    },
+    {
+      "event_id": "81fd6a65-9df9-4672-b875-1d3d11fd6a2f",
+      "user_id": "U-04068",
+      "event": "title_viewed",
+      "occurred_at": "2026-09-28T15:50:27.000Z",
+      "sent_at": "2026-09-28T15:50:27.000Z",
+      "received_at": "2026-09-28T15:50:27.378Z",
+      "session_id": "a90af6be-446b-4afe-ae67-3f456d170d04",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T0522"
+      },
+      "_effective_at": "2026-09-28T15:50:27.378Z"
+    },
+    {
+      "event_id": "433479d1-e7b8-45b0-bb25-846eb649ced5",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-09-28T16:15:24.000Z",
+      "sent_at": "2026-09-28T16:15:24.000Z",
+      "received_at": "2026-09-28T16:15:26.917Z",
+      "session_id": "232bb096-6883-4647-9f16-2e5070e9d57b",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "deeplink": "ott://c/cmp037/d6/title/T1978"
+      },
+      "_effective_at": "2026-09-28T16:15:26.917Z"
+    },
+    {
+      "event_id": "107de847-99bf-48bb-909a-997f65326953",
+      "user_id": "U-04068",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-28T16:15:52.000Z",
+      "sent_at": "2026-09-28T16:15:52.000Z",
+      "received_at": "2026-09-28T16:15:54.841Z",
+      "session_id": "232bb096-6883-4647-9f16-2e5070e9d57b",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-28T16:15:54.841Z"
+    },
+    {
+      "event_id": "e963b7d7-cee0-415b-849e-45abf3145645",
+      "user_id": "U-04068",
+      "event": "play_started",
+      "occurred_at": "2026-09-28T16:16:07.000Z",
+      "sent_at": "2026-09-28T16:16:07.000Z",
+      "received_at": "2026-09-28T16:16:08.044Z",
+      "session_id": "232bb096-6883-4647-9f16-2e5070e9d57b",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e4"
+      },
+      "_effective_at": "2026-09-28T16:16:08.044Z"
+    },
+    {
+      "event_id": "e5728aaf-e082-4f30-b6b5-d3ba11c168ba",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-28T16:17:07.000Z",
+      "sent_at": "2026-09-28T16:17:07.000Z",
+      "received_at": "2026-09-28T16:17:08.763Z",
+      "session_id": "232bb096-6883-4647-9f16-2e5070e9d57b",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e4",
+        "percent": 25
+      },
+      "_effective_at": "2026-09-28T16:17:08.763Z"
+    },
+    {
+      "event_id": "1a2ea9ab-b448-4ac1-b43a-48ca8706362d",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-28T16:18:07.000Z",
+      "sent_at": "2026-09-28T16:18:07.000Z",
+      "received_at": "2026-09-28T16:18:07.791Z",
+      "session_id": "232bb096-6883-4647-9f16-2e5070e9d57b",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e4",
+        "percent": 50
+      },
+      "_effective_at": "2026-09-28T16:18:07.791Z"
+    },
+    {
+      "event_id": "1e89c3c6-7680-40d8-9a07-d7fe3d090c61",
+      "user_id": "U-04068",
+      "event": "play_progress",
+      "occurred_at": "2026-09-28T16:19:07.000Z",
+      "sent_at": "2026-09-28T16:19:07.000Z",
+      "received_at": "2026-09-28T16:19:09.278Z",
+      "session_id": "232bb096-6883-4647-9f16-2e5070e9d57b",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e4",
+        "percent": 75
+      },
+      "_effective_at": "2026-09-28T16:19:09.278Z"
+    },
+    {
+      "event_id": "b05678c0-0cfd-4115-90b9-ec954aece421",
+      "user_id": "U-04068",
+      "event": "episode_completed",
+      "occurred_at": "2026-09-28T16:19:47.800Z",
+      "sent_at": "2026-09-28T16:19:47.800Z",
+      "received_at": "2026-09-28T16:19:49.768Z",
+      "session_id": "232bb096-6883-4647-9f16-2e5070e9d57b",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {
+        "title_id": "T1678",
+        "episode_id": "bhaja-moguba-d2-s1e4"
+      },
+      "_effective_at": "2026-09-28T16:19:49.768Z"
+    },
+    {
+      "event_id": "4db3d26b-482d-4427-83bd-0ebc5de63822",
+      "user_id": "U-04068",
+      "event": "app_open",
+      "occurred_at": "2026-10-01T06:06:00.000Z",
+      "sent_at": "2026-10-01T06:06:00.000Z",
+      "received_at": "2026-10-01T06:06:02.824Z",
+      "session_id": "7b620619-2efb-4b53-924c-bbc25528f080",
+      "app_dialect": "d2",
+      "app_language": "hin",
+      "platform": "ios",
+      "app_version": "6.0.7",
+      "properties": {},
+      "deliver_at": "2026-10-01T06:06:02.824Z",
+      "_is_current_trigger": true,
+      "_effective_at": "2026-10-01T06:06:02.824Z"
+    }
+  ],
+  "active_goal": null,
+  "goal_history": [],
+  "decisions": [
+    {
+      "decision_id": "D-00735",
+      "at": "2026-10-01T06:06:02.824Z",
+      "trigger_event_id": "4db3d26b-482d-4427-83bd-0ebc5de63822",
+      "action_id": null,
+      "goal_id": null,
+      "action": "NO_ACTION",
+      "reason": "no currently eligible goal has a measurable success signal"
+    }
+  ],
+  "learning": [],
+  "last_app_setting": {
+    "value": "d2",
+    "received_at": "2026-10-01T06:06:02.824Z",
+    "source": "event:4db3d26b-482d-4427-83bd-0ebc5de63822"
+  },
+  "opt_out_channels": []
+}

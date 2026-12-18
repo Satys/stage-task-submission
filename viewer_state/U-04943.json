@@ -1,0 +1,124 @@
+{
+  "user_id": "U-04943",
+  "arm": "agent",
+  "profile": {},
+  "profile_conflicts": [],
+  "events": [
+    {
+      "event_id": "fd754f26-41a7-4ea6-afd4-c2c9f00d4411",
+      "user_id": "U-04943",
+      "event": "signup_completed",
+      "occurred_at": "2026-09-30T06:12:16.030Z",
+      "sent_at": "2026-09-30T06:12:16.030Z",
+      "received_at": "2026-09-30T06:12:18.470Z",
+      "session_id": "6671f43f-f4bd-4055-9801-60b447982192",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.4",
+      "properties": {
+        "method": "phone_otp"
+      },
+      "_effective_at": "2026-09-30T06:12:18.470Z"
+    },
+    {
+      "event_id": "7367dca8-f0fe-40bd-a78c-5a4d624d8e21",
+      "user_id": "U-04943",
+      "event": "login_success",
+      "occurred_at": "2026-09-30T06:12:49.030Z",
+      "sent_at": "2026-09-30T06:12:49.030Z",
+      "received_at": "2026-09-30T06:12:51.360Z",
+      "session_id": "6671f43f-f4bd-4055-9801-60b447982192",
+      "app_dialect": null,
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.4",
+      "properties": {},
+      "_effective_at": "2026-09-30T06:12:51.360Z"
+    },
+    {
+      "event_id": "9d02f04f-8a38-4f04-b9eb-65ec594790c8",
+      "user_id": "U-04943",
+      "event": "app_open",
+      "occurred_at": "2026-09-30T06:12:53.030Z",
+      "sent_at": "2026-09-30T06:12:53.030Z",
+      "received_at": "2026-09-30T06:12:54.516Z",
+      "session_id": "6671f43f-f4bd-4055-9801-60b447982192",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.4",
+      "properties": {},
+      "_effective_at": "2026-09-30T06:12:54.516Z"
+    },
+    {
+      "event_id": "90c668e9-7232-4786-8203-3e53fcf64d9d",
+      "user_id": "U-04943",
+      "event": "app_open",
+      "occurred_at": "2026-09-30T15:57:14.000Z",
+      "sent_at": "2026-09-30T15:57:14.000Z",
+      "received_at": "2026-09-30T15:57:14.404Z",
+      "session_id": "72d249aa-0adb-4bb8-b44f-d909e0b62d5e",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.4",
+      "properties": {},
+      "_effective_at": "2026-09-30T15:57:14.404Z"
+    },
+    {
+      "event_id": "0dd7bbd6-fff5-4eae-9012-7a255a2078ec",
+      "user_id": "U-04943",
+      "event": "home_viewed",
+      "occurred_at": "2026-09-30T15:57:31.000Z",
+      "sent_at": "2026-09-30T15:57:31.000Z",
+      "received_at": "2026-09-30T15:57:33.523Z",
+      "session_id": "72d249aa-0adb-4bb8-b44f-d909e0b62d5e",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.4",
+      "properties": {
+        "layout": "default"
+      },
+      "_effective_at": "2026-09-30T15:57:33.523Z"
+    },
+    {
+      "event_id": "c0033b0e-dc9b-48e1-b22f-b5ee7a55b913",
+      "user_id": "U-04943",
+      "event": "app_open",
+      "occurred_at": "2026-10-01T04:56:04.740Z",
+      "sent_at": "2026-10-01T05:19:22.000Z",
+      "received_at": "2026-10-01T05:19:23.266Z",
+      "session_id": "e650ab38-729b-4f32-8323-7c16cae69a06",
+      "app_dialect": "d3",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.4",
+      "properties": {},
+      "deliver_at": "2026-10-01T05:19:23.266Z",
+      "_is_current_trigger": true,
+      "_effective_at": "2026-10-01T04:56:06.006Z"
+    }
+  ],
+  "active_goal": null,
+  "goal_history": [],
+  "decisions": [
+    {
+      "decision_id": "D-00641",
+      "at": "2026-10-01T05:19:23.266Z",
+      "trigger_event_id": "c0033b0e-dc9b-48e1-b22f-b5ee7a55b913",
+      "action_id": null,
+      "goal_id": null,
+      "action": "NO_ACTION",
+      "reason": "trigger is stale (1397 seconds by simulator clock correction); no real-time intervention"
+    }
+  ],
+  "learning": [],
+  "last_app_setting": {
+    "value": "d3",
+    "received_at": "2026-10-01T05:19:23.266Z",
+    "source": "event:c0033b0e-dc9b-48e1-b22f-b5ee7a55b913"
+  },
+  "opt_out_channels": []
+}

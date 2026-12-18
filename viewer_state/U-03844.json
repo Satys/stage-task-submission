@@ -1,0 +1,73 @@
+{
+  "user_id": "U-03844",
+  "arm": "holdout",
+  "profile": {
+    "user_id": "U-03844",
+    "signup_at": "2025-01-13T21:18:59.126Z",
+    "subscription_status": "never",
+    "plan_started_at": "",
+    "plan_ends_at": "",
+    "preferred_dialect": "d6",
+    "preferred_language": "hin",
+    "notifications_opt_in": "true",
+    "whatsapp_opt_in": "false",
+    "platform": "android",
+    "updated_at": "2026-09-29T13:26:19.677Z",
+    "snapshot_at": "2026-09-30T00:00:00.000Z"
+  },
+  "profile_conflicts": [],
+  "events": [
+    {
+      "event_id": "223ef858-241e-437c-87bd-61237e7ab159",
+      "user_id": "U-03844",
+      "event": "app_open",
+      "occurred_at": "2026-09-17T09:35:22.000Z",
+      "sent_at": "2026-09-17T09:35:22.000Z",
+      "received_at": "2026-09-17T09:35:24.165Z",
+      "session_id": "b0160c12-41b4-4abf-9807-2ad00129b207",
+      "app_dialect": "d6",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "_effective_at": "2026-09-17T09:35:24.165Z"
+    },
+    {
+      "event_id": "f87bdbf7-4d3b-473b-bef4-1af9054e2f45",
+      "user_id": "U-03844",
+      "event": "app_open",
+      "occurred_at": "2026-09-30T07:33:35.922Z",
+      "sent_at": "2026-10-01T04:47:41.258Z",
+      "received_at": "2026-10-01T04:47:42.258Z",
+      "session_id": "2910986e-81d8-48a3-a097-7c42efd947ea",
+      "app_dialect": "d6",
+      "app_language": "hin",
+      "platform": "android",
+      "app_version": "6.1.5",
+      "properties": {},
+      "deliver_at": "2026-10-01T04:47:42.258Z",
+      "_is_current_trigger": true,
+      "_effective_at": "2026-09-30T07:33:36.922Z"
+    }
+  ],
+  "active_goal": null,
+  "goal_history": [],
+  "decisions": [
+    {
+      "decision_id": "D-00550",
+      "at": "2026-10-01T04:47:42.258Z",
+      "trigger_event_id": "f87bdbf7-4d3b-473b-bef4-1af9054e2f45",
+      "action_id": null,
+      "goal_id": null,
+      "action": "NO_ACTION",
+      "reason": "trigger is stale (76445 seconds by simulator clock correction); no real-time intervention"
+    }
+  ],
+  "learning": [],
+  "last_app_setting": {
+    "value": "d6",
+    "received_at": "2026-10-01T04:47:42.258Z",
+    "source": "event:f87bdbf7-4d3b-473b-bef4-1af9054e2f45"
+  },
+  "opt_out_channels": []
+}
